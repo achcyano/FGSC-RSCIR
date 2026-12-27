@@ -185,6 +185,8 @@ Example record in `annotations/records_5way.json`:
 
 Full-gallery evaluation (`%`) with reference exclusion across **ARCIR**, **PatternCIR**, and **xView2-CIR** (see Table 1 in the paper for additional `R@20` and `R@50` results). FGSC-RSCIR uses `FLUX.2-klein-9B` as the default editing backend; bold marks the highest score in each column.
 
+We will also release the evaluation configurations for **FGSC-RSCIR** across all three benchmarks to facilitate reproducibility and further research.
+
 <table>
   <thead>
     <tr>
